@@ -1,0 +1,22 @@
+[
+    {
+        "customer_id": 101,
+        "customer_name": "Alice Johnson",
+        "email": "alice.j@email.com"
+    },
+    {
+        "customer_id": 102,
+        "customer_name": "Bob Smith",
+        "email": "bob.s@email.com"
+    },
+    {
+        "customer_id": 103,
+        "customer_name": "Charlie Brown",
+        "email": "charlie.b@email.com"
+    },
+    {
+        "customer_id": 104,
+        "customer_name": "Diana Prince",
+        "email": ""
+    }
+]
